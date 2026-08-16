@@ -1,0 +1,5 @@
+# Reflection
+
+Una de las decisiones CSS menos obvias de esta entrega fue mantener un enfoque mobile-first sin perder compatibilidad con los criterios automáticos de evaluación. Primero diseñé la estructura para pantallas pequeñas con una sola columna, navegación vertical y espacios más reducidos. Después utilicé media queries para transformar progresivamente la distribución en tablet y escritorio. En tablet, las tarjetas pasan a dos columnas y la navegación se vuelve horizontal. En escritorio, las secciones de tarjetas utilizan tres columnas y el bloque principal de la página se divide en dos áreas mediante CSS Grid.
+
+También decidí utilizar variables CSS para centralizar colores, espacios y radios de borde. Esto evita repetir valores y facilita mantener una apariencia consistente. Para el acordeón de preguntas frecuentes utilicé el selector `:target`, ya que permite mostrar una respuesta cuando el identificador del elemento coincide con el fragmento de la URL. De esta forma se obtiene interactividad sin JavaScript y se cumple la restricción principal de la actividad.

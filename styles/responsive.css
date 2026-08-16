@@ -1,0 +1,93 @@
+/* =========================
+   MicroERP - Responsive
+   Mobile-first approach
+   ========================= */
+
+/* Mobile: less than 640px
+   Base styles already target mobile.
+   This query makes the required mobile
+   breakpoint explicit. */
+@media (max-width: 639px) {
+    .container {
+        width: 94%;
+    }
+
+    .hero {
+        padding: 2.5rem 0;
+    }
+
+    .section {
+        padding: 2.75rem 0;
+    }
+
+    .hero-card,
+    .feature-card,
+    .role-card,
+    .team-card {
+        padding: 1.25rem;
+    }
+}
+
+/* Tablet: 640px to 1024px */
+@media (min-width: 640px) and (max-width: 1024px) {
+    .header-content {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .nav-list {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+
+    h1 {
+        font-size: 2.5rem;
+    }
+
+    .features,
+    .roles-grid,
+    .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Desktop: greater than 1024px */
+@media (min-width: 1025px) {
+    .header-content {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .nav-list {
+        flex-direction: row;
+        gap: 1.25rem;
+    }
+
+    .hero-grid {
+        grid-template-columns: 1.5fr 1fr;
+    }
+
+    h1 {
+        font-size: 3.2rem;
+    }
+
+    .features,
+    .roles-grid,
+    .team-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Additional large-screen breakpoint */
+@media (min-width: 1280px) {
+    .container {
+        max-width: 1200px;
+    }
+
+    .hero {
+        padding: 5rem 0;
+    }
+}

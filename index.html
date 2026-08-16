@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MicroERP, sistema web para consulta y gestión de productos de farmacia.">
+    <title>MicroERP | Gestión de farmacia</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-content">
+            <a class="brand" href="index.html">MicroERP</a>
+
+            <nav aria-label="Navegación principal">
+                <ul class="nav-list">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#funciones">Funciones</a></li>
+                    <li><a href="#usuarios">Usuarios</a></li>
+                    <li><a href="#faq">Preguntas frecuentes</a></li>
+                    <li><a href="about.html">Equipo</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio">
+            <div class="container hero-grid">
+                <div>
+                    <p class="eyebrow">Gestión sencilla para farmacias</p>
+                    <h1>Consulta y administra productos desde un solo lugar</h1>
+                    <p class="hero-text">
+                        MicroERP es una propuesta web que permite consultar productos,
+                        inventario, precios y disponibilidad según el tipo de usuario.
+                    </p>
+                    <a class="button" href="#funciones">Conocer funciones</a>
+                </div>
+
+                <aside class="hero-card" aria-label="Resumen de MicroERP">
+                    <h2>¿Qué ofrece?</h2>
+                    <ul>
+                        <li>Consulta de productos.</li>
+                        <li>Control de inventario.</li>
+                        <li>Información de precios y ubicación.</li>
+                        <li>Gestión según roles.</li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <section class="section" id="funciones">
+            <div class="container">
+                <p class="eyebrow">Funciones</p>
+                <h2>Todo lo esencial para la operación diaria</h2>
+
+                <div class="features">
+                    <article class="feature-card">
+                        <h3>Búsqueda de productos</h3>
+                        <p>
+                            Permite consultar productos por nombre, categoría o rango
+                            de precio de manera clara.
+                        </p>
+                    </article>
+
+                    <article class="feature-card">
+                        <h3>Consulta de inventario</h3>
+                        <p>
+                            Los usuarios autorizados pueden conocer el stock disponible
+                            y la ubicación del producto en la tienda.
+                        </p>
+                    </article>
+
+                    <article class="feature-card">
+                        <h3>Administración</h3>
+                        <p>
+                            El administrador puede registrar, actualizar y gestionar
+                            la información de los productos.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-alt" id="usuarios">
+            <div class="container">
+                <p class="eyebrow">Usuarios</p>
+                <h2>Una experiencia diferente para cada rol</h2>
+
+                <div class="roles-grid">
+                    <article class="role-card">
+                        <h3>Cliente</h3>
+                        <p>
+                            Consulta productos disponibles por categoría, nombre
+                            o valor.
+                        </p>
+                    </article>
+
+                    <article class="role-card">
+                        <h3>Vendedor</h3>
+                        <p>
+                            Consulta stock, precio, código, categoría y ubicación
+                            de los productos.
+                        </p>
+                    </article>
+
+                    <article class="role-card">
+                        <h3>Administrador</h3>
+                        <p>
+                            Cuenta con las funciones del vendedor y puede crear,
+                            modificar o actualizar productos.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="faq">
+            <div class="container">
+                <p class="eyebrow">FAQ</p>
+                <h2>Preguntas frecuentes</h2>
+                <p class="faq-intro">
+                    Selecciona una pregunta para desplegar su respuesta. Este
+                    acordeón funciona únicamente con CSS.
+                </p>
+
+                <article class="faq-item" id="faq-1">
+                    <h3>
+                        <a href="#faq-1">¿Qué es MicroERP?</a>
+                    </h3>
+                    <div class="faq-answer">
+                        <p>
+                            MicroERP es una propuesta de sistema web para facilitar
+                            la consulta y gestión de productos de una farmacia.
+                        </p>
+                        <a class="faq-close" href="#faq">Cerrar respuesta</a>
+                    </div>
+                </article>
+
+                <article class="faq-item" id="faq-2">
+                    <h3>
+                        <a href="#faq-2">¿Quién puede utilizar el sistema?</a>
+                    </h3>
+                    <div class="faq-answer">
+                        <p>
+                            El sistema contempla clientes, vendedores y
+                            administradores, cada uno con funciones diferentes.
+                        </p>
+                        <a class="faq-close" href="#faq">Cerrar respuesta</a>
+                    </div>
+                </article>
+
+                <article class="faq-item" id="faq-3">
+                    <h3>
+                        <a href="#faq-3">¿El acordeón utiliza JavaScript?</a>
+                    </h3>
+                    <div class="faq-answer">
+                        <p>
+                            No. El comportamiento se implementa con enlaces internos
+                            y el selector <code>:target</code> de CSS.
+                        </p>
+                        <a class="faq-close" href="#faq">Cerrar respuesta</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>MicroERP · Proyecto académico · Universidad de La Sabana · 2026</p>
+        </div>
+    </footer>
+</body>
+</html>
